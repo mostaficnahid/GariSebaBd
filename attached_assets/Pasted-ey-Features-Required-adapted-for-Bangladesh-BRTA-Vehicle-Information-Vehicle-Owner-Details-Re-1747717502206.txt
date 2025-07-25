@@ -1,0 +1,31 @@
+ey Features Required (adapted for Bangladesh):
+
+BRTA Vehicle Information (Vehicle Owner Details & Registration Status):
+
+Allow users to input a vehicle registration number to retrieve details from the Bangladesh Road Transport Authority (BRTA) database.
+Display: Vehicle owner's name (with privacy considerations), vehicle make/model, registration date, engine/chassis number, fitness certificate expiry, tax token expiry, and vehicle class.
+Challenge/Note: Prioritize exploring formal API partnerships with BRTA or legal methods to access this data. If direct integration isn't feasible, start with fitness/tax token expiry checks if more accessible.
+Traffic Fine (Challan) Check & Payment:
+
+Enable users to check for outstanding traffic fines issued by Bangladesh Traffic Police (e.g., DMP, CMP).
+Facilitate instant payment via popular Bangladeshi mobile banking services (Bkash, Nagad, Rocket) and local internet banking/card options.
+Vehicle Insurance Comparison & Renewal:
+
+Integrate with major Bangladeshi insurance companies (e.g., Sadharan Bima Corporation, Green Delta Insurance) to allow users to compare, purchase, and renew vehicle insurance policies.
+Include features for comparing quotes, instant policy issuance, and expiry reminders.
+Buy & Sell Cars (New & Used Car Marketplace):
+
+New Cars: Display specifications, features, and pricing for new vehicles available from authorized distributors in Bangladesh. Enable comparison.
+Used Cars: Provide a robust marketplace for private sellers and dealerships to list used cars. Include functionalities for uploading photos, detailed descriptions, and facilitating communication between buyers and sellers. Implement a 'Resale Value' estimation tool based on local market data.
+Car Service History (Tracking & Reporting):
+
+Allow users to manually record their vehicle's service history.
+Explore partnerships with authorized service centers and reputable independent garages in Bangladesh to potentially integrate their digital service records or encourage them to upload customer service data to the app.
+Generate reports including KM Reading, Accident History, and Part Replacements.
+Additional Desired Features for Bangladesh:
+
+Live Fuel Prices: Display current petrol, diesel, and CNG prices across various districts/cities.
+Driving License Status & Renewal Reminders: Integration with BRTA for driving license information.
+Roadside Assistance: Option to connect with local roadside assistance providers.
+Automotive News & Reviews: Content focused on the Bangladeshi car market.
+Bengali Language Support: Essential for widespread adoption.
